@@ -1,0 +1,63 @@
+Package: cinify-gate
+Architecture: amd64
+Version: 3.48.2.0-1
+Priority: optional
+Section: net
+Maintainer: cinify GmbH <support@cinify.io>
+Installed-Size: 102120
+Depends: libicu70 | libicu72 | libicu74 | libicu76, libssl3t64 | libssl3, ca-certificates
+Recommends: unixodbc
+Filename: pool/stable/c/cinify-gate/cinify-gate_3.48.2.0-1_amd64.deb
+Size: 44386972
+MD5sum: 9c7b279a6e6f2582453026bc4cf74bc5
+SHA1: e5269b9249c2eaced04f4be92f7206ae707e2bbc
+SHA256: a1b98c57017749ec67f9ce1c8ffcf484a03ba16f6ca5b63301024ad570dcfc12
+SHA512: 27ba31c7ac25d50ea76da5524441c0053da63dfa9f8b56b616e0d19ee71d18a44cac59d2d7a9968742eec6a80a860dbd037925f7c07f3cf015744aeb2e4da0a4
+Homepage: https://cinify.io
+Description: cinify Gate - local machine agent for the cinify cloud platform.
+ Runs scheduled tasks (SQL queries, file reads, CSV/XLSX exports) on the customer machine,
+ executes commands issued by the cinify cloud and reports status back to it.
+License: Proprietary
+
+Package: cinify-gate
+Architecture: amd64
+Version: 3.53.1.0-1
+Priority: optional
+Section: net
+Maintainer: cinify GmbH <support@cinify.io>
+Installed-Size: 102687
+Depends: libicu70 | libicu71 | libicu72 | libicu73 | libicu74 | libicu75 | libicu76 | libicu77 | libicu78 | libicu79 | libicu80 | libicu81 | libicu82 | libicu83 | libicu84 | libicu85 | libicu86 | libicu87 | libicu88 | libicu89 | libicu90 | libicu91 | libicu92 | libicu93 | libicu94 | libicu95 | libicu96 | libicu97 | libicu98 | libicu99, libssl3t64 | libssl3, ca-certificates
+Recommends: unixodbc
+Filename: pool/stable/c/cinify-gate/cinify-gate_3.53.1.0-1_amd64.deb
+Size: 44592944
+MD5sum: b4de0a7bddc162bfdd431e96741839cb
+SHA1: 068c4052e0c01483044c5193cbdd065a1a27885e
+SHA256: a85fa9fe81bdb71c212cd50a939733e5f2d5ac2345fc807207c29c742dfe6e9a
+SHA512: 2de29fef89a04946cf47cf6b2ce6d9d2bc85c2d7c45c75c333319987710fd0bbe3a2760a16522a796b238d90542d406aabcf9bedfb475ccac4fc770bd85c8954
+Homepage: https://cinify.io
+Description: cinify Gate - local machine agent for the cinify cloud platform.
+ Runs scheduled tasks (SQL queries, file reads, CSV/XLSX exports) on the customer machine,
+ executes commands issued by the cinify cloud and reports status back to it.
+License: Proprietary
+
+Package: cinify-gate
+Architecture: amd64
+Version: 3.54.0.0-1
+Priority: optional
+Section: net
+Maintainer: cinify GmbH <support@cinify.io>
+Installed-Size: 102863
+Depends: libicu70 | libicu71 | libicu72 | libicu73 | libicu74 | libicu75 | libicu76 | libicu77 | libicu78 | libicu79 | libicu80 | libicu81 | libicu82 | libicu83 | libicu84 | libicu85 | libicu86 | libicu87 | libicu88 | libicu89 | libicu90 | libicu91 | libicu92 | libicu93 | libicu94 | libicu95 | libicu96 | libicu97 | libicu98 | libicu99, libssl3t64 | libssl3, ca-certificates
+Recommends: unixodbc
+Filename: pool/stable/c/cinify-gate/cinify-gate_3.54.0.0-1_amd64.deb
+Size: 44657642
+MD5sum: f9e697b3870a46dca5b26fc827cc0002
+SHA1: e5da06fef87ea80c27c26d329bca4e7084cb8c58
+SHA256: 69be5cb96b39165f7101f55a69a8e2af6ee18720e85f17102cd501caad829189
+SHA512: 2adce51c78e3bb807e97b45c4bb7442c540fd652b36dbc28e5d3496e256ee5f337660e9b39396625ad1827fabb4d61baa9b9ad11786e693b22c7cc785f24bd74
+Homepage: https://cinify.io
+Description: cinify Gate - local machine agent for the cinify cloud platform.
+ Runs scheduled tasks (SQL queries, file reads, CSV/XLSX exports) on the customer machine,
+ executes commands issued by the cinify cloud and reports status back to it.
+License: Proprietary
+

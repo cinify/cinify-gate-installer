@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 17 Dec 2026 08:58:43 +0000
+Description: cinify Gate packages (stable)
+Label: cinify Gate
+Origin: cinify
+Suite: stable
+MD5Sum:
+ d0dafa5165c77d2cfbd3ae02845b1980             1494 Release
+ 71488fbcd5fac5bb081b5960859f2904             3419 main/binary-amd64/Packages
+ 951950ba555c3443603d920b1b8c2449             1118 main/binary-amd64/Packages.gz
+SHA1:
+ 4294a0da647dbd2e524f17f4398fda664c4459de             1494 Release
+ 800058a46592785cfd3a45dce7dd8e37c788541f             3419 main/binary-amd64/Packages
+ 2870d03650fda3228357751dd04f3fc5f124c503             1118 main/binary-amd64/Packages.gz
+SHA256:
+ a46697a8c8cbb81df2ba4cb93b0116233dd9f6cf8e1ae54e81acf562e8bcf318             1494 Release
+ 6ad17ae52c7662850e8bd279fea552d51d948f425d7b5375ea9f71d047001af9             3419 main/binary-amd64/Packages
+ 2b47dfefa0320d5458e6fe06469708c0f1b8dc754f1d2088d75add66273a33f4             1118 main/binary-amd64/Packages.gz
+SHA512:
+ 8a467365be5fd2f6dfd3c1dfdd8b37158bac9b7a8aec17b8b6c348cc71c669181192aeb8e92149015e03e911542d429e9fc0ef1234729b4c82966071b747a3ab             1494 Release
+ 4e750165f0c8e7cb76a44e441c5ace1230dd0b291b06b51d09d526c105af7e1fd54dea1fea2f28d80747823b4152166cb6ab4fc9667e3471506f198e3496291b             3419 main/binary-amd64/Packages
+ 375819d6c381437f21b4427c26a15632ccd45f52fe0c8cad84ed9bdfaed962cfe063a63324bcf647f1bc4934040f7e1652563b5ba31701f47e486de6d72c8876             1118 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEZQNDoxx76dUcdy13FvydBXScG40FAmsjpEMACgkQFvydBXSc
+G42X8g/+P1d+60hLyp/o3VpzImBoRiNzF3qsNfaRZa0MG85ISGVbUHslZqECLqGm
+mXawfrfJbpR+T1ZThxgZcMjwLdoRLe18pVCJJuownaHskv6Hglr5yUduwTxWcY8y
+Dn4EVGjxJ3Merat4j0S6wYG8Tj14pPhcm5BU32vkZWou+2CGm/Wg++1G4iB/2/v4
+rDj/v8Rg4Ibe8bkOui2mJkOlRt/YgB+VWo8nk8bh0YbcopmJHVWJKyLXLBOlaOxH
+gxlfJU5VuQzn5MNIiZFW6LtpAZWOctZ1nubXOq4SOt3Jxry2FSCcwkcPJrJkcf2+
+0+mx6uTJDk86V9lPnoyMWsRd7bwYV12MrgfvVJbY6u5sU8Gm63+yxP9L+smYWnVK
+y6I+yhUS3jltE9tRx1TimNOGYg79MTNJBgl2FmmUy/TAS+l3H6S7FYN5PSByvyPg
+9iAdOko2DMP9TRkwFl6qv9am0hD5T18hpWxGQuanlIVEyp3yi8/N+WFTwUJsyq9x
+W2i9ik8i4kLQo+eew3vAA3O8DCmJbZCjwsqkwsItWl08R0tNLQ5V6P9rpjRlzDhV
+FGqn5UmcxbyVI3D2faTDcGVU1kxGYhnaOwB5S3mMMSuHSCJw8CiJVR0kGMkeHQok
+12ExwhzCSAuS6UID+l63MmPanZUu3F3zEpOj5t+CHDAhY0Iti9E=
+=SPWe
+-----END PGP SIGNATURE-----

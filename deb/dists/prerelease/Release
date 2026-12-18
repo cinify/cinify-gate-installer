@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: prerelease
+Components: main
+Date: Fri, 18 Dec 2026 16:42:30 +0000
+Description: cinify Gate packages (prerelease)
+Label: cinify Gate
+Origin: cinify
+Suite: prerelease
+MD5Sum:
+ 457bbd8bca3bd4b0ab9f15ccdf9ebc79             1506 Release
+ 75896ebf57120c6bc8a2cdaeb2e237ec             3717 main/binary-amd64/Packages
+ 4c0e51942b5c232e9353353a3edee799             1108 main/binary-amd64/Packages.gz
+SHA1:
+ 798f8fe0b409fae0f0e347a809d4aca54d9d0216             1506 Release
+ 879e7d1bf762b0837938a042e0643ae2952baca7             3717 main/binary-amd64/Packages
+ 5f40c633907ed01516ecf30aacac1fc0c656747a             1108 main/binary-amd64/Packages.gz
+SHA256:
+ ce27d146ae214760f765740fa5ba1e3e37daba896413bcc9c19fb19975c868de             1506 Release
+ 7cbeb5db1d449a56932b04b6f3c23757280e9cd15266c0a049866ae4c7aafdae             3717 main/binary-amd64/Packages
+ cac3c04788def758675adca55304078f35fd2c9051b40e9b1cd8a21bf0778021             1108 main/binary-amd64/Packages.gz
+SHA512:
+ b74a37ec2baee22886289c88d79d3ac89eb9d9ed6cec1e064f1c291a93cbdb5f8999d70fa1f954bf621029e2b3c7dd6f8e0750988520c965d56b2d400376b6da             1506 Release
+ e2ec2c8deec36ff2a88508d8b840db248beb67bc2f9676748cffbd638106d49aa003656c90fea3c3e10f1e1e2f0b51141c50482383cac2055ed5417e8a5b0447             3717 main/binary-amd64/Packages
+ 9fba47ede5799efc14dd6183a36229eeaabbdcedfce7a3a6b77731d3c6392cad7dc95abcf86e7a888edb0fa5a6776bed235ee0d34992e2cfea516bb2afc34d17             1108 main/binary-amd64/Packages.gz
