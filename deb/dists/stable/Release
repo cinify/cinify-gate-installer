@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Wed, 23 Dec 2026 21:19:50 +0000
+Description: cinify Gate packages (stable)
+Label: cinify Gate
+Origin: cinify
+Suite: stable
+MD5Sum:
+ 886559425d22e4d65ffd540e038e9772             1494 Release
+ e4abad118f16288511990d89ad4fba13             3705 main/binary-amd64/Packages
+ 06cd5a7b51df38d88ecefd96d12262be             1117 main/binary-amd64/Packages.gz
+SHA1:
+ 7e3a1bac6e0d8859394222abdfd86aef69cecac9             1494 Release
+ f1deade58d1dc5081905d5665598455ae46acebb             3705 main/binary-amd64/Packages
+ cd9f9c191d467d50581ecbfa5478625512754a38             1117 main/binary-amd64/Packages.gz
+SHA256:
+ 1dc24c1bfa98d8b5685ee7e1ddffc9cddbc0bf15f2a22a24a8d01a47e71d1c2d             1494 Release
+ 122b0b6d26d5930788451b7a8057c5232fe8434ca96a967f4395d51547bdb296             3705 main/binary-amd64/Packages
+ ee0641e80c6cd57967d301c046d7e19e595a6320578b4ac2e2d26f0d2a6a504e             1117 main/binary-amd64/Packages.gz
+SHA512:
+ dcbf0d26532a5bd298496ee225f389e144435036cd6c93eb8092e16f91e7e6bc9c4bb5f83ba3472a6a8b283199947ff1e1c008b7c66b08101a8b422ede8abd4d             1494 Release
+ bd0e691490bd245514c42fee99b2e1f2329c3706c8fee39be38100566e847efe60c2cd1febf8a0c840612fd409cb51ebe27ca1722d4445064523474a2dbdab70             3705 main/binary-amd64/Packages
+ 65b9b20bc8922b9bb67114199c1c20df1a0502ad41b13f33403def39381340a46586b1d7eb1a9a4eb3277521cb5ac185819a7fac5dac6dcc45308994f0c3efde             1117 main/binary-amd64/Packages.gz
